@@ -45,6 +45,7 @@
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3895-count-digit-appearances](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Binary Search
@@ -75,6 +76,7 @@
 | [3870-count-commas-in-range](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3895-count-digit-appearances](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3895-count-digit-appearances) |
 ## Enumeration
 |  |
 | ------- |
