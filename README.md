@@ -63,6 +63,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0224-basic-calculator](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [1510-stone-game-iv](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/1510-stone-game-iv) |
