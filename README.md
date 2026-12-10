@@ -67,6 +67,7 @@
 | [0009-palindrome-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0224-basic-calculator](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0507-perfect-number) |
