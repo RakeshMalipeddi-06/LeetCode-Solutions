@@ -65,6 +65,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0224-basic-calculator](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0263-ugly-number) |
