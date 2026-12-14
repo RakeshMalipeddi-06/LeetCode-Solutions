@@ -1,8 +1,7 @@
 class Solution(object):
     def hammingWeight(self, n):
-        f = format(n, "b")
-        c = 0
-        for i in f:
-            if i == "1":
-                c += 1
-        return c
+        count = 0
+        while n:
+            n &= n - 1
+            count += 1
+        return count
