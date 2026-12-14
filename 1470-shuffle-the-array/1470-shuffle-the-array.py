@@ -5,12 +5,10 @@ class Solution(object):
         :type n: int
         :rtype: List[int]
         """
-        a=nums[:n]
-        b=nums[n:]
         r=[]
         for i in range(n):
-            r.append(a[i])
-            r.append(b[i])
+            r.append(nums[i])
+            r.append(nums[n+i])
         return r
 
         
