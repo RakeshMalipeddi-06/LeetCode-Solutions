@@ -7,6 +7,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
 | [0217-contains-duplicate](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
@@ -172,6 +173,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0853-car-fleet](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0853-car-fleet) |
@@ -291,6 +293,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0088-merge-sorted-array](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
