@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0063-unique-paths-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
@@ -114,6 +115,7 @@
 | [0005-longest-palindromic-substring](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0410-split-array-largest-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
@@ -214,6 +216,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
