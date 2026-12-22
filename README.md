@@ -79,6 +79,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
@@ -112,6 +113,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0062-unique-paths](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0410-split-array-largest-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
@@ -580,4 +582,8 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
