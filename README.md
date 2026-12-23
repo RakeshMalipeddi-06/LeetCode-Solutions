@@ -14,6 +14,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0213-house-robber-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0221-maximal-square](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
@@ -121,6 +122,7 @@
 | [0064-minimum-path-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0410-split-array-largest-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0740-delete-and-earn) |
@@ -223,6 +225,7 @@
 | [0063-unique-paths-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0130-surrounded-regions) |
+| [0221-maximal-square](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0909-snakes-and-ladders](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0909-snakes-and-ladders) |
