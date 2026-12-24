@@ -23,6 +23,7 @@
 | [0682-baseball-game](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0740-delete-and-earn) |
+| [0741-cherry-pickup](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0752-open-the-lock) |
 | [0853-car-fleet](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0853-car-fleet) |
@@ -126,6 +127,7 @@
 | [0410-split-array-largest-sum](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0740-delete-and-earn) |
+| [0741-cherry-pickup](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1510-stone-game-iv](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/1510-stone-game-iv) |
@@ -228,6 +230,7 @@
 | [0221-maximal-square](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0741-cherry-pickup](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0741-cherry-pickup) |
 | [0909-snakes-and-ladders](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
