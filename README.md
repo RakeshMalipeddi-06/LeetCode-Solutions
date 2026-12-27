@@ -107,6 +107,7 @@
 | [3870-count-commas-in-range](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3895-count-digit-appearances) |
 ## Enumeration
 |  |
@@ -269,6 +270,7 @@
 | [2418-sort-the-people](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -295,6 +297,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/RakeshMalipeddi-06/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
